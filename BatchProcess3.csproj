@@ -30,5 +30,7 @@
     <ItemGroup>
       <None Remove="Assets\Images\LogoPOS.svg" />
       <AvaloniaResource Include="Assets\Images\LogoPOS.svg" />
+      <None Remove="Assets\Font\Inter_18pt-Regular.ttf" />
+      <AvaloniaResource Include="Assets\Font\Inter_18pt-Regular.ttf" />
     </ItemGroup>
 </Project>
